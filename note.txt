@@ -1,0 +1,17 @@
+      {/* --- Carte de bienvenue --- */}
+          <div className="welcome-card">
+            <img
+              src="/sites/codedex/images/character_gifs/BWViimf.gif"
+              alt="characters walking"
+            />
+            <p className="welcome-text">
+              Welcome to <span translate="no">Codédex</span>!
+            </p>
+            <p className="welcome-cta">
+              Your coding journey awaits—but first let's find something to learn.
+            </p>
+            <button className="btn-primary nes-pointer">
+              <span>Get Started</span>
+            </button>
+          </div>
+        </div>

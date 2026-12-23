@@ -1,0 +1,198 @@
+/* ------------------------------------------------------------------
+   Codédex clone coverage layer.
+   The generated codedex.css mirrors the source styled-components rules;
+   this file adds the wrapper contract, lazy modal/drawer state styles,
+   and the few rules the source declares dynamically.
+   Everything is scoped under .codedex so the Twilight Comix site at "/"
+   is never affected.
+------------------------------------------------------------------- */
+
+.codedex {
+  position: relative;
+  overflow-x: clip;
+  min-height: 100vh;
+  background-color: rgb(2, 6, 23);
+  --butter-bar-height: 119px;
+}
+
+.codedex.chrome-scope {
+  min-height: 0;
+}
+
+@media (min-width: 480px) {
+  .codedex {
+    --butter-bar-height: 88px;
+  }
+}
+
+@media (min-width: 768px) {
+  .codedex {
+    --butter-bar-height: 84px;
+  }
+}
+
+@media (min-width: 900px) {
+  .codedex {
+    --butter-bar-height: 52px;
+  }
+}
+
+/* Guard against unscoped element rules from the Twilight Comix stylesheet
+   (global h2 font shorthand / heading transforms) leaking into Codédex. */
+.codedex h2 {
+  font-family: inherit;
+  font-size: 1.5em;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: normal;
+  text-transform: none;
+  text-shadow: none;
+}
+
+/* Footer link lists must not pick up the Twilight ".links a" utility. */
+.codedex .links a {
+  opacity: 1;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+/* Inline arrow icons inside pixel buttons (Tailwind preflight makes svg block). */
+.codedex .btn-content svg {
+  display: inline;
+  vertical-align: middle;
+}
+
+/* The mobile drawer is only used below the desktop breakpoint. */
+@media (min-width: 1024px) {
+  .codedex .bHFmdU {
+    display: none;
+  }
+}
+
+/* ---------- pricing billing toggle (yearly / monthly) ---------- */
+
+.codedex .kKIBKE,
+.codedex .lblcKQ {
+  border-radius: 100px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  width: 208px;
+  height: 41px;
+  display: flex;
+  padding: 2px;
+  position: relative;
+  font-family: Mulish, sans-serif;
+}
+
+.codedex .kKIBKE button,
+.codedex .lblcKQ button {
+  background-color: transparent;
+  border-width: medium;
+  border-style: none;
+  border-color: currentcolor;
+  border-image: none;
+  outline: none;
+  width: 100%;
+  border-radius: 100px;
+  z-index: 2;
+  color: rgb(2, 6, 23);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 150%;
+}
+
+.codedex .kKIBKE .slider,
+.codedex .lblcKQ .slider {
+  transition-duration: 0.2s;
+  z-index: 1;
+  position: absolute;
+  top: 2px;
+  left: calc(0% + 2px);
+  background-color: rgb(255, 255, 255);
+  width: calc(50% - 2px);
+  height: calc(100% - 4px);
+}
+
+.codedex .lblcKQ .slider {
+  left: calc(50% + 2px);
+}
+
+.codedex .kKIBKE .inactive,
+.codedex .lblcKQ .inactive {
+  color: rgb(255, 255, 255);
+}
+
+/* ---------- search drawer: loading / no-results states ---------- */
+
+.codedex .gIfLZZ {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.codedex .gIfLZZ .spinner {
+  display: block;
+  width: 29px;
+  height: 30px;
+  animation: codedex-spin 1s linear infinite;
+}
+
+.codedex .gIfLZZ .searching-for {
+  margin: 0;
+  max-width: 90%;
+  color: rgb(148, 163, 184);
+  font-family: Mulish, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+  text-align: center;
+}
+
+.codedex .hvSDrR {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.codedex .hvSDrR img {
+  display: block;
+  width: 100px;
+  height: 100px;
+  aspect-ratio: 1 / 1;
+  image-rendering: pixelated;
+}
+
+.codedex .hvSDrR .no-search-results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  color: rgb(148, 163, 184);
+  font-family: Mulish, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+  text-align: center;
+}
+
+.codedex .hvSDrR .no-search-results span {
+  display: block;
+  font-weight: 700;
+}
+
+@keyframes codedex-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

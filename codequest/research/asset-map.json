@@ -1,0 +1,437 @@
+{
+  "fonts/press-start-2p-latin.woff2": {
+    "source": "https://fonts.gstatic.com/s/pressstart2p/v14/e3t4euO8T-267oIAQAu6jDQyK3nVivM.woff2",
+    "bytes": 12440,
+    "status": "skip"
+  },
+  "fonts/mulish-400-latin.woff2": {
+    "source": "https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexZNR8aevG547LTdNwA.woff2",
+    "bytes": 13548,
+    "status": "skip"
+  },
+  "fonts/mulish-500-latin.woff2": {
+    "source": "https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexaFR8aevG547LTdNwA.woff2",
+    "bytes": 13528,
+    "status": "skip"
+  },
+  "fonts/mulish-600-latin.woff2": {
+    "source": "https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexU1W8aevG547LTdNwA.woff2",
+    "bytes": 13568,
+    "status": "skip"
+  },
+  "fonts/mulish-700-latin.woff2": {
+    "source": "https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexXRW8aevG547LTdNwA.woff2",
+    "bytes": 13500,
+    "status": "skip"
+  },
+  "fonts/mulish-800-latin.woff2": {
+    "source": "https://fonts.gstatic.com/s/mulish/v13/1Ptyg83HX_SGhgqO0yLcmjzUAuWexRNW8aevG547LTdNwA.woff2",
+    "bytes": 13612,
+    "status": "skip"
+  },
+  "fonts/pixelgrid-squarebolds.woff": {
+    "source": "https://www.codedex.io/fonts/pixelgrid-squarebolds.woff",
+    "bytes": 12952,
+    "status": "skip"
+  },
+  "fonts/pixelgrid-squarebolds.woff2": {
+    "source": "https://www.codedex.io/fonts/pixelgrid-squarebolds.woff2",
+    "bytes": 11568,
+    "status": "skip"
+  },
+  "fonts/pixelgrid-squareboldm.woff": {
+    "source": "https://www.codedex.io/fonts/pixelgrid-squareboldm.woff",
+    "bytes": 12768,
+    "status": "skip"
+  },
+  "fonts/pixelgrid-squareboldm.woff2": {
+    "source": "https://www.codedex.io/fonts/pixelgrid-squareboldm.woff2",
+    "bytes": 11492,
+    "status": "skip"
+  },
+  "fonts/pixelgrid-squareboldxl.woff": {
+    "source": "https://www.codedex.io/fonts/pixelgrid-squareboldxl.woff",
+    "bytes": 32928,
+    "status": "skip"
+  },
+  "fonts/pixelgrid-squareboldxl.woff2": {
+    "source": "https://www.codedex.io/fonts/pixelgrid-squareboldxl.woff2",
+    "bytes": 19100,
+    "status": "skip"
+  },
+  "fonts/Hack-Regular.ttf": {
+    "source": "https://www.codedex.io/fonts/Hack-Regular.ttf",
+    "bytes": 309408,
+    "status": "skip"
+  },
+  "fonts/Scrambled_Eggs_Bold.ttf": {
+    "source": "https://www.codedex.io/fonts/Scrambled_Eggs_Bold.ttf",
+    "bytes": 52597,
+    "status": "skip"
+  },
+  "fonts/dogica.otf": {
+    "source": "https://www.codedex.io/_next/static/media/dogica.8c4894b8.otf",
+    "bytes": 34256,
+    "status": "skip"
+  },
+  "images/coin-cropped.png": {
+    "source": "https://www.codedex.io/images/coin-cropped.png",
+    "bytes": 8209,
+    "status": "skip"
+  },
+  "images/favicon.png": {
+    "source": "https://www.codedex.io/images/favicon.png",
+    "bytes": 8110,
+    "status": "skip"
+  },
+  "images/favicon.svg": {
+    "source": "https://www.codedex.io/images/favicon.svg",
+    "bytes": 18330,
+    "status": "skip"
+  },
+  "images/apple-touch-icon.png": {
+    "source": "https://www.codedex.io/images/apple-touch-icon.png",
+    "bytes": 14540,
+    "status": "skip"
+  },
+  "images/homepage/s.png": {
+    "source": "https://www.codedex.io/images/homepage/s.png",
+    "bytes": 3449,
+    "status": "skip"
+  },
+  "images/homepage/LandingPage_Text.gif": {
+    "source": "https://www.codedex.io/images/homepage/LandingPage_Text.gif",
+    "bytes": 8320,
+    "status": "skip"
+  },
+  "images/homepage/hearticon.svg": {
+    "source": "https://www.codedex.io/images/homepage/hearticon.svg",
+    "bytes": 1009,
+    "status": "skip"
+  },
+  "images/homepage/csta.png": {
+    "source": "https://www.codedex.io/images/image%2065%20(3).png",
+    "bytes": 4039,
+    "status": "skip"
+  },
+  "images/landing-page-seo.png": {
+    "source": "https://www.codedex.io/images/landing-page-seo.png",
+    "bytes": 218316,
+    "status": "skip"
+  },
+  "images/homepage/LandingPage_Sky.webp": {
+    "source": "https://www.codedex.io/images/homepage/LandingPage_Sky.webp",
+    "bytes": 2254,
+    "status": "skip"
+  },
+  "images/homepage/LandingPage_Mountain.webp": {
+    "source": "https://www.codedex.io/images/homepage/LandingPage_Mountain.webp",
+    "bytes": 2772,
+    "status": "skip"
+  },
+  "images/homepage/LandingPage_Hills.webp": {
+    "source": "https://www.codedex.io/images/homepage/LandingPage_Hills.webp",
+    "bytes": 64138,
+    "status": "skip"
+  },
+  "images/homepage/LandingPage_Mascot.webp": {
+    "source": "https://www.codedex.io/images/homepage/LandingPage_Mascot.webp",
+    "bytes": 47944,
+    "status": "skip"
+  },
+  "images/homepage/LandingPage_Grass.webp": {
+    "source": "https://www.codedex.io/images/homepage/LandingPage_Grass.webp",
+    "bytes": 34102,
+    "status": "skip"
+  },
+  "images/homepage/town-sq.webp": {
+    "source": "https://www.codedex.io/images/homepage/town%20sq.webp",
+    "bytes": 49284,
+    "status": "skip"
+  },
+  "images/character_gifs/Ai30sjf.gif": {
+    "source": "https://www.codedex.io/images/character_gifs/Ai30sjf.gif",
+    "bytes": 144896,
+    "status": "skip"
+  },
+  "images/character_gifs/battle.gif": {
+    "source": "https://www.codedex.io/images/character_gifs/battle.gif",
+    "bytes": 48113,
+    "status": "skip"
+  },
+  "images/character_gifs/dZ7Qu9K.gif": {
+    "source": "https://www.codedex.io/images/character_gifs/dZ7Qu9K.gif",
+    "bytes": 38683,
+    "status": "skip"
+  },
+  "images/character_gifs/tekmLsi.gif": {
+    "source": "https://www.codedex.io/images/character_gifs/tekmLsi.gif",
+    "bytes": 54442,
+    "status": "skip"
+  },
+  "images/character_gifs/qOSmiVc.gif": {
+    "source": "https://www.codedex.io/images/character_gifs/qOSmiVc.gif",
+    "bytes": 60025,
+    "status": "skip"
+  },
+  "images/character_gifs/6wYeoCS.gif": {
+    "source": "https://www.codedex.io/images/character_gifs/6wYeoCS.gif",
+    "bytes": 28767,
+    "status": "skip"
+  },
+  "images/courses/python-banner.webp": {
+    "source": "https://www.codedex.io/images/python/python-banner.webp",
+    "bytes": 32440,
+    "status": "skip"
+  },
+  "images/courses/html-banner.webp": {
+    "source": "https://www.codedex.io/images/html/html-banner.webp",
+    "bytes": 35108,
+    "status": "skip"
+  },
+  "images/courses/css-banner.webp": {
+    "source": "https://www.codedex.io/images/css/css-banner.webp",
+    "bytes": 45888,
+    "status": "skip"
+  },
+  "images/courses/javascript-banner.webp": {
+    "source": "https://www.codedex.io/images/javascript/javascript-banner.webp",
+    "bytes": 50540,
+    "status": "skip"
+  },
+  "images/courses/sql-banner.webp": {
+    "source": "https://www.codedex.io/images/sql/sql-banner.webp",
+    "bytes": 98374,
+    "status": "skip"
+  },
+  "images/courses/gen-ai-banner.webp": {
+    "source": "https://www.codedex.io/images/gen-ai/gen-ai-banner.webp",
+    "bytes": 758382,
+    "status": "skip"
+  },
+  "images/homepage/certificate.webp": {
+    "source": "https://www.codedex.io/images/homepage/certificate.webp",
+    "bytes": 87478,
+    "status": "skip"
+  },
+  "images/homepage/monthlychallenge.webp": {
+    "source": "https://www.codedex.io/images/homepage/monthlychallenge.webp",
+    "bytes": 43312,
+    "status": "skip"
+  },
+  "images/pricing/boy-working.svg": {
+    "source": "https://www.codedex.io/images/pricing/boy-working.svg",
+    "bytes": 8475,
+    "status": "skip"
+  },
+  "images/pricing/girl-working.svg": {
+    "source": "https://www.codedex.io/images/pricing/girl-working.svg",
+    "bytes": 15380,
+    "status": "skip"
+  },
+  "images/pricing/classroom.svg": {
+    "source": "https://www.codedex.io/images/pricing/classroom.svg",
+    "bytes": 33677,
+    "status": "skip"
+  },
+  "images/socials/tiktok.png": {
+    "source": "https://www.codedex.io/images/tiktok_logo.png",
+    "bytes": 3129,
+    "status": "skip"
+  },
+  "images/socials/spotify.png": {
+    "source": "https://www.codedex.io/images/Untitled%20(64%20x%2064%20px).png",
+    "bytes": 1071,
+    "status": "skip"
+  },
+  "images/socials/discord.png": {
+    "source": "https://www.codedex.io/images/socials/discord.png",
+    "bytes": 791,
+    "status": "skip"
+  },
+  "video/slideshow/learnstepvideo.mp4": {
+    "source": "https://www.codedex.io/images/landing-page/slideshow/learnstepvideo.mp4",
+    "bytes": 472661,
+    "status": "skip"
+  },
+  "video/slideshow/practicestepvideo.mp4": {
+    "source": "https://www.codedex.io/images/landing-page/slideshow/practicestepvideo.mp4",
+    "bytes": 434492,
+    "status": "skip"
+  },
+  "video/slideshow/buildstepvideo.mp4": {
+    "source": "https://www.codedex.io/images/landing-page/slideshow/buildstepvideo.mp4",
+    "bytes": 251128,
+    "status": "skip"
+  },
+  "video/homepage/charactercustomiser.mp4": {
+    "source": "https://www.codedex.io/video/homepage/charactercustomiser.mp4",
+    "bytes": 170901,
+    "status": "skip"
+  },
+  "video/homepage/chaptercomplete.mp4": {
+    "source": "https://www.codedex.io/video/homepage/chaptercomplete.mp4",
+    "bytes": 199040,
+    "status": "skip"
+  },
+  "video/homepage/portfolio-projects/project-showcase1.mp4": {
+    "source": "https://www.codedex.io/video/homepage/portfolio-projects/project-showcase1.mp4",
+    "bytes": 310250,
+    "status": "skip"
+  },
+  "audio/codedex_pronunciation.mp3": {
+    "source": "https://www.codedex.io/audio/codedex_pronunciation.mp3",
+    "bytes": 4904,
+    "status": "skip"
+  },
+  "video/homepage/v1video.mp4": {
+    "source": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/assets%2Flandingpage%2Fv1video.mp4?alt=media&token=c13c0b56-148e-4b89-85ec-00d40b8539dc",
+    "bytes": 24708705,
+    "status": "skip"
+  },
+  "images/stories/alan.png": {
+    "source": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/assets%2Flandingpage%2FAlan.png?alt=media&token=afa4d76a-d50c-4549-8ea3-f5bc67dd72d9",
+    "bytes": 237679,
+    "status": "skip"
+  },
+  "images/stories/moses.png": {
+    "source": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/assets%2Flandingpage%2FMoses.png?alt=media&token=713a4508-093a-4d83-b388-dd4afc07a1ea",
+    "bytes": 363699,
+    "status": "skip"
+  },
+  "images/stories/anjali.png": {
+    "source": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/blogs%2Ffrom-best-first-time-hack-to-fullstack-developer-anjali-sharma%2Fbanner.png?alt=media&token=ba911bcc-9f0d-4e61-9af7-767f10233a8c",
+    "bytes": 2056336,
+    "status": "skip"
+  },
+  "images/avatars/palchhin.webp": {
+    "source": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/avatars%2FcBDYgcHbVyZ6sJRw9zZt89yA3AJ2%2Fprofile.webp?alt=media&token=bc3d368d-725e-4c55-832b-62318020d165",
+    "bytes": 17176,
+    "status": "skip"
+  },
+  "images/avatars/sonny.gif": {
+    "source": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/avatars%2Ff3vq4kwmixfMb7pB3bTtKUHQMTx2%2Fprofile.gif?alt=media&token=e57356fe-570f-422d-bac8-cbf0e2faa75b",
+    "bytes": 5228184,
+    "status": "skip"
+  },
+  "images/avatars/intelagense.webp": {
+    "source": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/avatars%2Ft0UFoMvXxjf1q1Ne3la3Sgh0Iar2%2Fprofile.webp?alt=media&token=c4272444-6aee-4e9c-8b7d-fee29536ee44",
+    "bytes": 13840,
+    "status": "skip"
+  },
+  "video/homepage/portfolio-projects/project-showcase2.mp4": {
+    "source": "https://www.codedex.io/video/homepage/portfolio-projects/project-showcase2.mp4",
+    "bytes": 326733,
+    "status": "skip"
+  },
+  "video/homepage/portfolio-projects/project-showcase3.mp4": {
+    "source": "https://www.codedex.io/video/homepage/portfolio-projects/project-showcase3.mp4",
+    "bytes": 205972,
+    "status": "skip"
+  },
+  "video/homepage/portfolio-projects/project-showcase4.mp4": {
+    "source": "https://www.codedex.io/video/homepage/portfolio-projects/project-showcase4.mp4",
+    "bytes": 214767,
+    "status": "skip"
+  },
+  "video/homepage/portfolio-projects/project-showcase5.mp4": {
+    "source": "https://www.codedex.io/video/homepage/portfolio-projects/project-showcase5.mp4",
+    "bytes": 109879,
+    "status": "skip"
+  },
+  "video/homepage/portfolio-projects/project-showcase6.mp4": {
+    "source": "https://www.codedex.io/video/homepage/portfolio-projects/project-showcase6.mp4",
+    "bytes": 189545,
+    "status": "skip"
+  },
+  "images/courses/nav-paython-image.png": {
+    "source": "https://www.codedex.io/images/python/nav-paython-image.png",
+    "bytes": 12939,
+    "status": "skip"
+  },
+  "images/courses/github-copilot-banner.webp": {
+    "source": "https://www.codedex.io/images/github-copilot/github-copilot-banner.webp",
+    "bytes": 69984,
+    "status": "skip"
+  },
+  "images/courses/machine-learning-banner.webp": {
+    "source": "https://www.codedex.io/images/machine-learning/machine-learning-banner.webp",
+    "bytes": 163352,
+    "status": "skip"
+  },
+  "images/courses/react-banner.webp": {
+    "source": "https://www.codedex.io/images/react/react-banner.webp",
+    "bytes": 2085400,
+    "status": "skip"
+  },
+  "images/courses/nodejs-banner.webp": {
+    "source": "https://www.codedex.io/images/nodejs/nodejs-banner.webp",
+    "bytes": 260206,
+    "status": "skip"
+  },
+  "images/courses/numpy-banner.webp": {
+    "source": "https://www.codedex.io/images/numpy/numpy-banner.webp",
+    "bytes": 68730,
+    "status": "skip"
+  },
+  "images/courses/pandas-banner.webp": {
+    "source": "https://www.codedex.io/images/pandas/pandas-banner.webp",
+    "bytes": 77816,
+    "status": "skip"
+  },
+  "images/courses/matplotlib-banner.webp": {
+    "source": "https://www.codedex.io/images/matplotlib/matplotlib-banner.webp",
+    "bytes": 70514,
+    "status": "skip"
+  },
+  "images/courses/cpp-banner.webp": {
+    "source": "https://www.codedex.io/images/cpp/cpp-banner.webp",
+    "bytes": 34416,
+    "status": "skip"
+  },
+  "images/courses/java-banner.webp": {
+    "source": "https://www.codedex.io/images/java/java-banner.webp",
+    "bytes": 754548,
+    "status": "skip"
+  },
+  "images/courses/data-structures-and-algorithms-banner.webp": {
+    "source": "https://www.codedex.io/images/data-structures-and-algorithms/data-structures-and-algorithms-banner.webp",
+    "bytes": 15670,
+    "status": "skip"
+  },
+  "images/courses/command-line-banner.webp": {
+    "source": "https://www.codedex.io/images/command-line/command-line-banner.webp",
+    "bytes": 129746,
+    "status": "skip"
+  },
+  "images/courses/lua-banner.webp": {
+    "source": "https://www.codedex.io/images/lua/lua-banner.webp",
+    "bytes": 92702,
+    "status": "skip"
+  },
+  "images/courses/phaser-banner.webp": {
+    "source": "https://www.codedex.io/images/phaser/phaser-banner.webp",
+    "bytes": 123298,
+    "status": "skip"
+  },
+  "images/courses/p5-banner.webp": {
+    "source": "https://www.codedex.io/images/p5/p5-banner.webp",
+    "bytes": 33978,
+    "status": "skip"
+  },
+  "images/character_gifs/search.gif": {
+    "source": "https://www.codedex.io/images/character_gifs/search.gif",
+    "bytes": 13756,
+    "status": "skip"
+  },
+  "images/courses/git-github-banner.jpg": {
+    "source": "https://cdn.wallpapersafari.com/26/68/CK7JQZ.jpg",
+    "bytes": 282443,
+    "status": "skip"
+  },
+  "images/homepage/video-poster.webp": {
+    "source": "https://firebasestorage.googleapis.com/v0/b/codedex-io.appspot.com/o/assets%2Flandingpage%2F6b2ecd08-c734-474c-985c-8e36d85fdc03.webp?alt=media&token=6fa26860-f87f-47fd-b08e-2c97de5f7eed",
+    "bytes": 214228,
+    "status": "ok"
+  }
+}
