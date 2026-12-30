@@ -1,0 +1,14 @@
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.0">
+  <persistence-unit name="progressPU">
+    <class>tn.codequest.progress.model.Enrollment</class>
+    <class>tn.codequest.progress.model.LessonProgress</class>
+    <class>tn.codequest.progress.model.CertificateRequest</class>
+    <class>tn.codequest.progress.model.PublicationBatch</class>
+    <properties>
+      <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/progress_db"/>
+      <property name="jakarta.persistence.jdbc.user" value="root"/>
+      <property name="jakarta.persistence.jdbc.password" value=""/>
+      <property name="hibernate.hbm2ddl.auto" value="update"/>
+    </properties>
+  </persistence-unit>
+</persistence>

@@ -1,0 +1,15 @@
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.0">
+  <persistence-unit name="academicPU">
+    <class>tn.codequest.academic.model.Room</class>
+    <class>tn.codequest.academic.model.RoomExercise</class>
+    <class>tn.codequest.academic.model.RoomStudent</class>
+    <class>tn.codequest.academic.model.Submission</class>
+    <class>tn.codequest.academic.model.RoomProgress</class>
+    <properties>
+      <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/academic_db"/>
+      <property name="jakarta.persistence.jdbc.user" value="root"/>
+      <property name="jakarta.persistence.jdbc.password" value=""/>
+      <property name="hibernate.hbm2ddl.auto" value="update"/>
+    </properties>
+  </persistence-unit>
+</persistence>

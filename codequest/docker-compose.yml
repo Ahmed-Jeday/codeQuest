@@ -1,0 +1,148 @@
+# CodeQuest / CodeCampus — infrastructure Docker
+#
+# Étape 1 (par défaut, fonctionne dès maintenant) :
+#   docker compose up -d            -> démarre MySQL uniquement
+#
+# Étape 2 (quand les 6 projets Maven seront présents à la racine) :
+#   docker compose --profile services up -d --build
+#   -> construit et démarre les 6 services + MySQL.
+#
+# Les services sont placés derrière le profil « services » car les dossiers
+# user-service/, course-service/, ... ne sont pas encore dans le dépôt.
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: codequest-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Copy .env.example to .env and set MYSQL_ROOT_PASSWORD}
+      MYSQL_USER: ${MYSQL_USER:-codequest}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-codequest_pwd}
+    command:
+      - --default-authentication-plugin=mysql_native_password
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    ports:
+      # 3307 par défaut pour éviter un conflit avec un MySQL local.
+      - "127.0.0.1:${MYSQL_PORT:-3307}:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./backend/docker/mysql/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: [ "CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent" ]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  # ---------------------------------------------------------------------------
+  # Étape 2 — services Java (profil « services »)
+  # Contexte de build = racine du dépôt ; chaque Dockerfile est multi-stage
+  # Maven -> JRE 17 dans backend/docker/services/.
+  # ---------------------------------------------------------------------------
+
+  user-service:
+    profiles: ["services"]
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: backend/docker/services/user-service.Dockerfile
+    ports: ["8081:8081"]
+    environment:
+      DB_URL: jdbc:mysql://mysql:3306/user_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      DB_USER: ${MYSQL_USER:-codequest}
+      DB_PASSWORD: ${MYSQL_PASSWORD:-codequest_pwd}
+    depends_on:
+      mysql: { condition: service_healthy }
+
+  course-service:
+    profiles: ["services"]
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: backend/docker/services/course-service.Dockerfile
+    ports: ["8082:8082"]
+    environment:
+      DB_URL: jdbc:mysql://mysql:3306/course_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      DB_USER: ${MYSQL_USER:-codequest}
+      DB_PASSWORD: ${MYSQL_PASSWORD:-codequest_pwd}
+      USER_SERVICE_URL: http://user-service:8081
+    depends_on:
+      mysql: { condition: service_healthy }
+
+  assessment-service:
+    profiles: ["services"]
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: backend/docker/services/assessment-service.Dockerfile
+    ports: ["8083:8083"]
+    environment:
+      DB_URL: jdbc:mysql://mysql:3306/assessment_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      DB_USER: ${MYSQL_USER:-codequest}
+      DB_PASSWORD: ${MYSQL_PASSWORD:-codequest_pwd}
+      COURSE_SERVICE_URL: http://course-service:8082
+    depends_on:
+      mysql: { condition: service_healthy }
+      course-service: { condition: service_started }
+
+  progress-service:
+    profiles: ["services"]
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: backend/docker/services/progress-service.Dockerfile
+    ports: ["8084:8084"]
+    environment:
+      DB_URL: jdbc:mysql://mysql:3306/progress_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      DB_USER: ${MYSQL_USER:-codequest}
+      DB_PASSWORD: ${MYSQL_PASSWORD:-codequest_pwd}
+      USER_SERVICE_URL: http://user-service:8081
+      COURSE_SERVICE_URL: http://course-service:8082
+      ASSESSMENT_SERVICE_URL: http://assessment-service:8083
+      CERTIFICATE_SOAP_URL: http://certificate-service:8085/ws/certificates
+      ACADEMIC_SOAP_URL: http://academic-service:8086/ws/academic
+    depends_on:
+      mysql: { condition: service_healthy }
+      user-service: { condition: service_started }
+      course-service: { condition: service_started }
+      assessment-service: { condition: service_started }
+      certificate-service: { condition: service_started }
+      academic-service: { condition: service_started }
+
+  certificate-service:
+    profiles: ["services"]
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: backend/docker/services/certificate-service.Dockerfile
+    ports: ["8085:8085"]
+    environment:
+      DB_URL: jdbc:mysql://mysql:3306/certificate_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      DB_USER: ${MYSQL_USER:-codequest}
+      DB_PASSWORD: ${MYSQL_PASSWORD:-codequest_pwd}
+    depends_on:
+      mysql: { condition: service_healthy }
+
+  academic-service:
+    profiles: ["services"]
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: backend/docker/services/academic-service.Dockerfile
+    ports: ["8086:8086"]
+    environment:
+      DB_URL: jdbc:mysql://mysql:3306/academic_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      DB_USER: ${MYSQL_USER:-codequest}
+      DB_PASSWORD: ${MYSQL_PASSWORD:-codequest_pwd}
+      USER_SERVICE_URL: http://user-service:8081
+      COURSE_SERVICE_URL: http://course-service:8082
+      ASSESSMENT_SERVICE_URL: http://assessment-service:8083
+    depends_on:
+      mysql: { condition: service_healthy }
+      user-service: { condition: service_started }
+      course-service: { condition: service_started }
+      assessment-service: { condition: service_started }
+
+volumes:
+  mysql_data:

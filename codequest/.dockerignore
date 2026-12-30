@@ -1,0 +1,8 @@
+# Keep the backend build context small and free of secrets.
+.git
+.github
+.env
+frontend
+**/target
+**/.idea
+**/*.iml

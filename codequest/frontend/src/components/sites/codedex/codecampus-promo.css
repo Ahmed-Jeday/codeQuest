@@ -1,0 +1,125 @@
+.codedex .codecampus-promo-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 0 16px;
+  margin: 0 0 56px;
+}
+
+.codedex .codecampus-promo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: min(660px, 100%);
+  margin: 0;
+  padding: 14px 18px;
+  color: #f8fbff;
+  text-align: left;
+  text-decoration: none;
+  background: rgba(8, 40, 76, 0.82);
+  border: 2px solid rgba(255, 218, 93, 0.8);
+  box-shadow: 0 5px 0 rgba(5, 32, 62, 0.65);
+  transition: transform 140ms ease, background-color 140ms ease;
+}
+
+.codedex .codecampus-promo:hover {
+  color: #fff;
+  text-decoration: none;
+  background: rgba(8, 40, 76, 0.96);
+  transform: translateY(-2px);
+}
+
+.codedex .codecampus-promo:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+.codedex .codecampus-promo-icon {
+  display: grid;
+  flex: 0 0 60px;
+  width: 60px;
+  height: 60px;
+  place-items: center;
+  background: #ffda5d;
+  image-rendering: pixelated;
+}
+
+.codedex .codecampus-promo-icon img {
+  image-rendering: pixelated;
+}
+
+.codedex .codecampus-promo-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+  font-family: Mulish, sans-serif;
+}
+
+.codedex .codecampus-promo-eyebrow {
+  color: #ffda5d;
+  font-family: PixelGridS, sans-serif;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.codedex .codecampus-promo-copy strong {
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.codedex .codecampus-promo-copy > span:last-child {
+  color: #d4e2ef;
+  font-size: 14px;
+}
+
+.codedex .codecampus-promo-action {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+  color: #ffda5d;
+  font-family: Mulish, sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.codedex .codecampus-promo-action span {
+  font-size: 20px;
+}
+
+@media (max-width: 600px) {
+  .codedex .codecampus-promo {
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .codedex .codecampus-promo-icon {
+    flex-basis: 44px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .codedex .codecampus-promo-icon img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .codedex .codecampus-promo-copy strong {
+    font-size: 15px;
+  }
+
+  .codedex .codecampus-promo-copy > span:last-child {
+    font-size: 13px;
+  }
+
+  .codedex .codecampus-promo-action {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .codedex .codecampus-promo {
+    transition: none;
+  }
+}
